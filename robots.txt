@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/forefront-simulator-solutions-of-tennessee-nashvil/sitemap.xml
+Sitemap: https://local-business-guides.github.io/forefront-simulator-solutions-of-tennessee-nashvil/news-sitemap.xml
